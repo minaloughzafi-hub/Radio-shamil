@@ -1,0 +1,9 @@
+{
+  "appId": "com.radio.app",
+  "appName": "راديو شامل",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
